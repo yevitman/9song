@@ -1,0 +1,6 @@
+{
+  "name": "구찬송가",
+  "description": "모바일 최적화 구찬송가 558장 악보 뷰어 및 목차 관리 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

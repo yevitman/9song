@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --user-ui-scale: 1;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* 소형/일반 스마트폰 (< 390px): 한 화면에 알맞게 들어오도록 컴팩트한 기본 배율 적용 */
+    font-size: calc(13px * var(--user-ui-scale, 1));
+  }
+
+  /* 대화면 스마트폰 (390px ~ 639px) */
+  @media (min-width: 390px) and (max-width: 639px) {
+    html {
+      font-size: calc(13.5px * var(--user-ui-scale, 1));
+    }
+  }
+
+  /* 소형 태블릿 / 폴더블 펼침 화면 (640px ~ 767px) */
+  @media (min-width: 640px) {
+    html {
+      font-size: calc(17px * var(--user-ui-scale, 1));
+    }
+  }
+
+  /* 일반 태블릿 패드 / 아이패드 / 갤럭시탭 세로 (768px ~ 1023px) */
+  @media (min-width: 768px) {
+    html {
+      font-size: calc(19px * var(--user-ui-scale, 1));
+    }
+  }
+
+  /* 대형 태블릿 패드 / 가로 모드 (1024px 이상) */
+  @media (min-width: 1024px) {
+    html {
+      font-size: calc(20.5px * var(--user-ui-scale, 1));
+    }
+  }
+
+  body {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
